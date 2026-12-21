@@ -1,0 +1,19 @@
+setting,arm,pair_dates,n_pairs,mean,min,max
+e3c-en,wordings,same date (Sep),3,0.1137,0.0949,0.142
+e3c-en,wordings,same date (Dec),10,0.1178,0.0994,0.1477
+e3c-en,wordings,across dates,15,0.1156,0.0798,0.1448
+e3c-en,draws,same date (Sep),3,0.1873,0.165,0.2039
+e3c-en,draws,same date (Dec),10,0.2104,0.1511,0.3066
+e3c-en,draws,across dates,15,0.1872,0.1201,0.3032
+e3c-fr,wordings,same date (Sep),3,0.1154,0.1049,0.1319
+e3c-fr,wordings,same date (Dec),10,0.1323,0.0907,0.1669
+e3c-fr,wordings,across dates,15,0.1221,0.094,0.1703
+e3c-fr,draws,same date (Sep),3,0.1801,0.1641,0.2029
+e3c-fr,draws,same date (Dec),10,0.1897,0.1663,0.226
+e3c-fr,draws,across dates,15,0.1751,0.1363,0.2127
+medmentions-en,wordings,same date (Sep),3,0.1746,0.136,0.1983
+medmentions-en,wordings,same date (Dec),10,0.2042,0.1752,0.2376
+medmentions-en,wordings,across dates,15,0.1849,0.1293,0.2451
+medmentions-en,draws,same date (Sep),3,0.3077,0.286,0.3277
+medmentions-en,draws,same date (Dec),10,0.317,0.2847,0.3574
+medmentions-en,draws,across dates,15,0.3459,0.2943,0.3917
